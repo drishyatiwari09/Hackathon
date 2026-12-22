@@ -1,5 +1,5 @@
 # Hackathon
-Team UNDERDOGS
+Team THE UNDERDOGS
 Aakash
 Drishya
 Paras
